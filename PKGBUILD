@@ -1,7 +1,7 @@
 # Maintainer: NightStars <nightstars@galaxistars.com>
 
 pkgname=cursor-ai-bin
-pkgver=3.36.16
+pkgver=3.36.17
 pkgrel=1
 pkgdesc='AI-first coding environment'
 arch=('x86_64')
@@ -11,12 +11,12 @@ install=cursor-ai-bin.install
 depends=(xdg-utils ripgrep nodejs
   'gcc-libs' 'hicolor-icon-theme' 'libxkbfile')
 options=(!strip !debug) # Don't break ext of VSCode
-_commit=8e1f540a5e4b70ab51906d5d002d36fe642e5d47
+_commit=5c09263f429eb7cf507fe340eafd085d06af34b3
 source=("https://downloads.cursor.com/production/${_commit}/linux/x64/deb/amd64/deb/cursor_${pkgver}_amd64.deb"
 rg.sh)
 sha512sums=('SKIP'
   'a66d01d7bffe84fc0ec7b31ca1a63e39484eff43b125ffcd5b5b2218280e24c30933bd9a49b243b83605c60e94e5e4f3e4173131f50bcaf05df52ff218c25ad5')
-sha512sums[0]=47e5b57884da3ea62e583888524f2bfb3920e589b20757d1cce6372360f54ea10863fe68434a94cf4b8d458965d7bb6e69a57de4d9dc8d2010e4c299dcd3a392
+sha512sums[0]=9ba3f66d928b8e87cc04b7dd86bed404df4fea2443e9f43088d4297b9a9d5cacecdc11c4dffddb5698e2ab5affe9310a70971837514b2a5e0a43e6c0c87248ff
 noextract=(cursor_${pkgver}_amd64.deb) # avoid double tarball
 _app=usr/share/cursor/resources/app
 package() {
